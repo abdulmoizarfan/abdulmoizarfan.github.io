@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abdulmoiz Arfan</title>
+<meta name="claude:search" content="A personal portfolio website for a data science student. It shows featured projects with screenshots, a grid of GitHub projects, experience, community work and contact links, in a clean white and deep teal design. Also called a developer portfolio or personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eeee);--mut:light-dark(#555b63,#9fb0b2);--teal:light-dark(#0b5d63,#5cc4c9);--deep:#0b5d63;--rule:light-dark(#e3e6e8,#22302f);--card:light-dark(#f6f8f8,#132022)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:10px}
+a{color:var(--teal)}.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;border-top:1px solid var(--rule)}.lead{color:var(--mut);max-width:62ch;margin:0 0 32px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav .w{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-family:"Libre Caslon Text",serif;font-size:19px;margin-right:auto}
+nav .scroll{display:flex;gap:18px;overflow-x:auto;white-space:nowrap}
+nav .scroll a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;padding:10px 0}
+nav .scroll a:hover{color:var(--teal)}
+nav b{white-space:nowrap;flex:none}@media(max-width:600px){nav b{display:none}nav .scroll{gap:16px}}
+</style>
+<nav><div class="w"><b>Abdulmoiz Arfan</b><div class="scroll"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#ai">How I build</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding:64px 0 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:end}
+.hero h1{font-size:clamp(40px,5.6vw,58px);color:#fff}
+.hero p{color:#d6ecec;font-size:18px;max-width:46ch}
+.hero .tag{font-weight:600;color:#fff;margin:14px 0 6px;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 56px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.p{background:#fff;color:var(--deep)}.btn.o{border:1.5px solid #9cd3d5;color:#fff}
+.btn:focus-visible{outline:3px solid #ffd84a;outline-offset:2px}
+.shots{position:relative;height:440px}
+.shots img{position:absolute;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.shots .web{width:86%;right:0;top:20px;border:1px solid rgba(255,255,255,.2)}
+.shots .ph{width:28%;left:0;bottom:-30px;border-radius:26px;border:6px solid #0a0a0a}
+.shots .ph2{width:24%;left:24%;bottom:-70px;border-radius:24px;border:6px solid #0a0a0a}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}.shots{height:320px}}
+</style>
+<header class="hero"><div class="w">
+<div>
+<h1>Abdulmoiz Arfan</h1>
+<div class="tag">Data Science at UIC · builder · community tech lead</div>
+<p>I build practical tools with Python, SQL and AI, and I use them to help real people: nonprofits, my community center, small business clients, and my own goals. My mission is to use technology for the people who need it most.</p>
+<div class="btns"><a class="btn p" href="#work">See my work</a><a class="btn o" href="https://github.com/abdulmoizarfan">GitHub</a><a class="btn o" href="https://www.linkedin.com/in/abdulmoizarfan">LinkedIn</a></div>
+</div>
+<div class="shots"><img class="web" src="img/iqra.jpg" alt="Iqra Global Education Project website homepage"><img class="ph" src="img/car-welcome.jpg" alt="Private car app welcome screen"><img class="ph2" src="img/car-assigned.jpg" alt="Private car app driver on the way screen"></div>
+</div></header>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-bottom:1px solid var(--rule)}
+.stats div{padding:26px 20px;border-right:1px solid var(--rule)}.stats div:last-child{border:0}
+.stats b{display:block;font-family:"Libre Caslon Text",serif;font-size:34px;color:var(--teal);line-height:1.1}
+.stats span{color:var(--mut);font-size:14.5px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--rule)}}
+</style>
+<div class="w"><div class="stats">
+<div><b>Top 10</b><span>DemonHacks 26, of 35 teams</span></div>
+<div><b>1,500+</b><span>students served by BobyNet since 2020</span></div>
+<div><b>~20</b><span>volunteers I coordinate at ICCD</span></div>
+<div><b>Summer '27</b><span>incoming AI Context Analyst Intern, Centene</span></div>
+</div></div>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center;margin-bottom:64px}
+.feat.r{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.feat.r .pic{order:2}
+.feat h3{font-size:28px;margin:6px 0 10px}.feat .k{color:var(--teal);font-weight:600;font-size:14.5px}
+.feat p{margin:0 0 12px}.feat ul{margin:0 0 14px;padding-left:20px}.feat li{margin:4px 0}
+.pic img{width:100%;border-radius:12px;border:1px solid var(--rule);display:block}
+.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.phones img{border-radius:18px;border:5px solid #0a0a0a}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:4px 12px;font-size:13.5px}
+@media(max-width:860px){.feat,.feat.r{grid-template-columns:1fr}.feat.r .pic{order:0}}
+</style>
+<section id="work"><div class="w">
+<h2>Featured work</h2><p class="lead">Two projects where I built something for real people, from the first idea to a working product.</p>
+
+<div class="feat"><div class="pic"><img src="img/iqra.jpg" alt="Iqra GEP homepage"></div><div>
+<div class="k">Nonprofit · Technology Manager</div><h3>Iqra Global Education Project</h3>
+<p>A nonprofit helping students and orphans who can't afford school get both worldly and Islamic education. I run the website, the donation setup and the organization's tech.</p>
+<ul><li>5-page site (Home, About, Our Work, Donate, Contact) hosted from GitHub at iqragep.org</li>
+<li>Used Claude Code to fix navigation across every page: logo links home, Donate button everywhere, working footer links</li>
+<li>Planned separate Zakat and donation options so donors know where their money goes</li></ul>
+<div class="chips"><span>HTML/CSS</span><span>Claude Code</span><span>GitHub</span><span>Google Workspace</span></div>
+<p style="margin-top:14px"><a href="https://github.com/abdulmoizarfan/iqragep-website">View code</a> · <a href="https://iqragep.org">Live site</a></p>
+</div></div>
+
+<div class="feat r"><div class="pic phones"><img src="img/car-quote.jpg" alt="Fixed price quote screen"><img src="img/car-assigned.jpg" alt="Driver on the way screen"><img src="img/car-d-home.jpg" alt="Owner dashboard"><img src="img/car-d-earnings.jpg" alt="Weekly earnings screen"></div><div>
+<div class="k">Client prototype · built with Claude</div><h3>Private car booking app</h3>
+<p>A clickable prototype of a black-car booking app for one chauffeur's own business, built so my client could try the whole app on his phone before paying for development.</p>
+<ul><li>Two apps in one: rider (book, fixed price, track, pay, rate) and owner (requests, earnings, clients)</li>
+<li>Prices come from owner settings: base fare, per mile, per minute, minimum and flat airport rates, with no surge</li>
+<li>Full booking flow, receipts, scheduling and a weekly earnings dashboard</li></ul>
+<div class="chips"><span>JavaScript</span><span>Product design</span><span>Claude</span></div>
+<p style="margin-top:14px"><a href="https://abdulmoizarfan.github.io/noir-car-app-prototype/">Try the prototype</a> · <a href="https://github.com/abdulmoizarfan/noir-car-app-prototype">View code</a></p>
+</div></div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.card h3{font-size:21px;margin-bottom:4px}.card .k{color:var(--teal);font-size:13.5px;font-weight:600;margin-bottom:10px}
+.card p{margin:0 0 14px;font-size:15.5px}.card .chips{margin-top:auto;margin-bottom:14px}.card a{font-weight:600;font-size:14.5px}
+</style>
+<section id="projects"><div class="w">
+<h2>Projects</h2><p class="lead">Everything here is on my GitHub. Most of these started as school, hackathon or work problems I wanted to solve.</p>
+<div class="grid" id="pg"></div>
+</div></section>
+
+<style>
+.ai{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.ai div{border-top:3px solid var(--teal);padding-top:16px}.ai h3{font-size:21px;margin-bottom:8px}.ai p{margin:0;color:var(--mut);font-size:15.5px}
+.steps{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.steps span{background:var(--deep);color:#fff;border-radius:10px;padding:10px 16px;font-weight:600;font-size:14.5px}
+.mission{margin-top:40px;font-family:"Libre Caslon Text",serif;font-size:clamp(22px,2.6vw,28px);line-height:1.35;max-width:36ch}
+@media(max-width:860px){.ai{grid-template-columns:1fr}}
+</style>
+<section id="ai"><div class="w">
+<h2>How I build with AI</h2><p class="lead">Claude Code and Claude are my main tools. I describe the problem, let the AI read the project and propose changes, then I review, test and push every change myself.</p>
+<div class="ai">
+<div><h3>Claude Code for real projects</h3><p>From nonprofit websites to Python backends, I use Claude Code to plan, edit and test code, and I keep every project in GitHub so each change is tracked.</p></div>
+<div><h3>My 2027 goal ladder</h3><p>I built a life plan that breaks yearly goals for school, business, self-development and faith into monthly, weekly and daily steps. Claude runs a morning plan, nightly review and weekly score with me.</p></div>
+<div><h3>Automations that save hours</h3><p>I run scheduled AI workflows for email, calendars, trackers and my internship search, all feeding Google Sheets so I can see everything in one place.</p></div>
+</div>
+<div class="steps"><span>1 · Describe the problem</span><span>2 · AI reads and plans</span><span>3 · I review and test</span><span>4 · Commit to GitHub</span><span>5 · Ship it</span></div>
+<p class="mission">I believe having a mission in life matters. Mine is to use technology to help people who need it most.</p>
+</div></section>
+
+<style>
+.tl{display:grid;gap:0}.tl div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.tl b{display:block;font-size:17px}.tl em{font-style:normal;color:var(--teal);font-weight:600;font-size:14.5px}.tl p{margin:4px 0 0;color:var(--mut);font-size:15.5px}
+.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:40px}
+.side h3{font-size:21px;margin-bottom:8px}
+@media(max-width:700px){.tl div{grid-template-columns:1fr;gap:4px}.side{grid-template-columns:1fr}}
+</style>
+<section id="experience"><div class="w">
+<h2>Experience &amp; community</h2><p class="lead">Work, internships and the community roles where I learned the most.</p>
+<div class="tl" id="tl"></div>
+<div class="side">
+<div><h3>Education</h3><p>B.S. Data Science (Business Analytics foundation)<br>University of Illinois Chicago · expected May 2028</p></div>
+<div><h3>Languages</h3><p>Urdu, Punjabi and Hindi (fluent) · Arabic (intermediate)</p></div>
+</div>
+</div></section>
+
+<style>
+#contact{background:var(--deep);color:#fff;border:0}
+#contact h2{color:#fff}#contact p{color:#d6ecec;max-width:56ch}
+.cl{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+footer{padding:22px 0;color:var(--mut);font-size:13.5px}
+</style>
+<section id="contact"><div class="w">
+<h2>Let's build something useful</h2>
+<p>I'm based in Des Plaines, near Chicago, and open to internships, nonprofit tech work and client projects.</p>
+<p>Email: abdulmoiz.arf@gmail.com · Phone: (224) 722-9190</p>
+<div class="cl"><a class="btn p" href="mailto:abdulmoiz.arf@gmail.com">Email me</a><a class="btn o" href="https://www.linkedin.com/in/abdulmoizarfan">LinkedIn</a><a class="btn o" href="https://github.com/abdulmoizarfan">GitHub</a></div>
+</div></section>
+<footer><div class="w">© 2026 Abdulmoiz Arfan</div></footer>
+
+<script>
+{
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const P=[
+["Chicago Atlas","DemonHacks 26 finalist · Top 10 of 35","A city-navigation and real-time safety alert backend. I built the Python and SQL side: proximity queries, route safety scoring and a FastAPI REST API.",["Python","SQL","FastAPI"],"chicago-atlas"],
+["AI Syllabus Assistant","LLM + RAG","Reads messy PDF and Word syllabi, finds every exam and deadline with retrieval plus an LLM, and syncs them to Google Calendar or an .ics file.",["Python","Gemini API","RAG","Google Calendar API"],"ai-syllabus-assistant"],
+["Algorithmic Trading Bot","Data + sentiment","Pulls 10+ years of market data, scores news sentiment and proposes trades with technical indicators, all shown in a Streamlit dashboard. Paper trading by default.",["Python","pandas","Streamlit","Plotly"],"algorithmic-trading-bot"],
+["CEA Tracker","AI automation","Inventory intelligence for 100+ collectible assets: SQL price history, two-way Google Sheets sync, low-stock alerts and AI-written business reports.",["Python","SQL","Sheets API","LLM"],"cea-tracker"],
+["BobyNet","Since 2020 · 1,500+ students","Free study resources I started when school went online. Rebuilt as a fast static site with a resource directory, focus timer, flashcards and GPA calculator.",["HTML","CSS","JavaScript"],"bobynet"],
+["Halal Trade Desk","In progress","A Shariah-compliant swing-trading dashboard with a watchlist, trade risk check, session review and portfolio pages.",["Next.js","TypeScript"],"Stock-Market-Analysis-Dashboard"]];
+document.getElementById('pg').innerHTML=P.map(([t,k,d,c,r])=>`<div class="card"><h3>${esc(t)}</h3><div class="k">${esc(k)}</div><p>${esc(d)}</p><div class="chips">${c.map(x=>`<span>${esc(x)}</span>`).join('')}</div><a href="https://github.com/abdulmoizarfan/${esc(r)}">View on GitHub →</a></div>`).join('');
+const T=[
+["Summer 2027","AI Context Analyst Intern","Centene · incoming",""],
+["Current","Technology Manager","Iqra Global Education Project","Website, donation setup and tech for an education nonprofit."],
+["Current","Tech Lead & Volunteer Coordinator","Islamic Community Center of Des Plaines","Coordinate about 20 volunteers. Built a Google Sheets tracker for volunteers and assets during Ramadan and events, and run email and data with Mailchimp."],
+["Past","AI Automation Developer","CEA Tracker","Built an AI workflow for market data backed by a SQL database."],
+["Past","AI Intern","heckt AI","Worked on a team building AI agents for small businesses. Learned prompt engineering and how to connect AI to different APIs and connectors."],
+["Past","Web Development Intern","Success Redefined","Mostly website development, with some data work."]];
+document.getElementById('tl').innerHTML=T.map(([w,r,o,d])=>`<div><em>${esc(w)}</em><span><b>${esc(r)}</b>${esc(o)}${d?`<p>${esc(d)}</p>`:''}</span></div>`).join('');
+}
+</script>
+</body></html>
