@@ -27,7 +27,7 @@ nav .scroll a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight
 nav .scroll a:hover{color:var(--teal)}
 nav b{white-space:nowrap;flex:none}@media(max-width:600px){nav b{display:none}nav .scroll{gap:16px}}
 </style>
-<nav><div class="w"><b>Abdulmoiz Arfan</b><div class="scroll"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#ai">How I build</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="w"><b>Abdulmoiz Arfan</b><div class="scroll"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
 .hero{background:var(--deep);color:#fff;padding:64px 0 0;overflow:hidden}
@@ -59,17 +59,16 @@ nav b{white-space:nowrap;flex:none}@media(max-width:600px){nav b{display:none}na
 </div></header>
 
 <style>
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-bottom:1px solid var(--rule)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-bottom:1px solid var(--rule)}
 .stats div{padding:26px 20px;border-right:1px solid var(--rule)}.stats div:last-child{border:0}
 .stats b{display:block;font-family:"Libre Caslon Text",serif;font-size:34px;color:var(--teal);line-height:1.1}
 .stats span{color:var(--mut);font-size:14.5px}
-@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--rule)}}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--rule)}.stats div:last-child{grid-column:1/-1}}
 </style>
 <div class="w"><div class="stats">
 <div><b>Top 10</b><span>DemonHacks 26, of 35 teams</span></div>
 <div><b>1,500+</b><span>students served by BobyNet since 2020</span></div>
 <div><b>~20</b><span>volunteers I coordinate at ICCD</span></div>
-<div><b>Summer '27</b><span>incoming AI Context Analyst Intern, Centene</span></div>
 </div></div>
 
 <style>
@@ -89,14 +88,14 @@ nav b{white-space:nowrap;flex:none}@media(max-width:600px){nav b{display:none}na
 <div class="k">Nonprofit · Technology Manager</div><h3>Iqra Global Education Project</h3>
 <p>A nonprofit helping students and orphans who can't afford school get both worldly and Islamic education. I run the website, the donation setup and the organization's tech.</p>
 <ul><li>5-page site (Home, About, Our Work, Donate, Contact) hosted from GitHub at iqragep.org</li>
-<li>Used Claude Code to fix navigation across every page: logo links home, Donate button everywhere, working footer links</li>
+<li>Fixed navigation across every page: logo links home, Donate button everywhere, working footer links</li>
 <li>Planned separate Zakat and donation options so donors know where their money goes</li></ul>
 <div class="chips"><span>HTML/CSS</span><span>Claude Code</span><span>GitHub</span><span>Google Workspace</span></div>
 <p style="margin-top:14px"><a href="https://github.com/abdulmoizarfan/iqragep-website">View code</a> · <a href="https://iqragep.org">Live site</a></p>
 </div></div>
 
 <div class="feat r"><div class="pic phones"><img src="img/car-quote.jpg" alt="Fixed price quote screen"><img src="img/car-assigned.jpg" alt="Driver on the way screen"><img src="img/car-d-home.jpg" alt="Owner dashboard"><img src="img/car-d-earnings.jpg" alt="Weekly earnings screen"></div><div>
-<div class="k">Client prototype · built with Claude</div><h3>Private car booking app</h3>
+<div class="k">Client prototype</div><h3>Private car booking app</h3>
 <p>A clickable prototype of a black-car booking app for one chauffeur's own business, built so my client could try the whole app on his phone before paying for development.</p>
 <ul><li>Two apps in one: rider (book, fixed price, track, pay, rate) and owner (requests, earnings, clients)</li>
 <li>Prices come from owner settings: base fare, per mile, per minute, minimum and flat airport rates, with no surge</li>
@@ -118,23 +117,9 @@ nav b{white-space:nowrap;flex:none}@media(max-width:600px){nav b{display:none}na
 </div></section>
 
 <style>
-.ai{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.ai div{border-top:3px solid var(--teal);padding-top:16px}.ai h3{font-size:21px;margin-bottom:8px}.ai p{margin:0;color:var(--mut);font-size:15.5px}
-.steps{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
-.steps span{background:var(--deep);color:#fff;border-radius:10px;padding:10px 16px;font-weight:600;font-size:14.5px}
-.mission{margin-top:40px;font-family:"Libre Caslon Text",serif;font-size:clamp(22px,2.6vw,28px);line-height:1.35;max-width:36ch}
-@media(max-width:860px){.ai{grid-template-columns:1fr}}
+.mission{margin:0;font-family:"Libre Caslon Text",serif;font-size:clamp(22px,2.6vw,28px);line-height:1.35;max-width:36ch}
 </style>
-<section id="ai"><div class="w">
-<h2>How I build with AI</h2><p class="lead">Claude Code and Claude are my main tools. I describe the problem, let the AI read the project and propose changes, then I review, test and push every change myself.</p>
-<div class="ai">
-<div><h3>Claude Code for real projects</h3><p>From nonprofit websites to Python backends, I use Claude Code to plan, edit and test code, and I keep every project in GitHub so each change is tracked.</p></div>
-<div><h3>My 2027 goal ladder</h3><p>I built a life plan that breaks yearly goals for school, business, self-development and faith into monthly, weekly and daily steps. Claude runs a morning plan, nightly review and weekly score with me.</p></div>
-<div><h3>Automations that save hours</h3><p>I run scheduled AI workflows for email, calendars, trackers and my internship search, all feeding Google Sheets so I can see everything in one place.</p></div>
-</div>
-<div class="steps"><span>1 · Describe the problem</span><span>2 · AI reads and plans</span><span>3 · I review and test</span><span>4 · Commit to GitHub</span><span>5 · Ship it</span></div>
-<p class="mission">I believe having a mission in life matters. Mine is to use technology to help people who need it most.</p>
-</div></section>
+<section><div class="w"><p class="mission">I believe having a mission in life matters. Mine is to use technology to help people who need it most.</p></div></section>
 
 <style>
 .tl{display:grid;gap:0}.tl div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--rule)}
@@ -160,7 +145,7 @@ footer{padding:22px 0;color:var(--mut);font-size:13.5px}
 </style>
 <section id="contact"><div class="w">
 <h2>Let's build something useful</h2>
-<p>I'm based in Des Plaines, near Chicago, and open to internships, nonprofit tech work and client projects.</p>
+<p>I'm based near Chicago and open to internships, nonprofit tech work and client projects.</p>
 <p>Email: abdulmoiz.arf@gmail.com</p>
 <div class="cl"><a class="btn p" href="mailto:abdulmoiz.arf@gmail.com">Email me</a><a class="btn o" href="https://www.linkedin.com/in/abdulmoizarfan">LinkedIn</a><a class="btn o" href="https://github.com/abdulmoizarfan">GitHub</a></div>
 </div></section>
@@ -178,7 +163,6 @@ const P=[
 ["Halal Trade Desk","In progress","A Shariah-compliant swing-trading dashboard with a watchlist, trade risk check, session review and portfolio pages.",["Next.js","TypeScript"],"Stock-Market-Analysis-Dashboard"]];
 document.getElementById('pg').innerHTML=P.map(([t,k,d,c,r,live])=>`<div class="card"><h3>${esc(t)}</h3><div class="k">${esc(k)}</div><p>${esc(d)}</p><div class="chips">${c.map(x=>`<span>${esc(x)}</span>`).join('')}</div><span>${live?`<a href="${esc(live)}">Try it →</a> · `:''}<a href="https://github.com/abdulmoizarfan/${esc(r)}">View on GitHub →</a></span></div>`).join('');
 const T=[
-["Summer 2027","AI Context Analyst Intern","Centene · incoming",""],
 ["Current","Technology Manager","Iqra Global Education Project","Website, donation setup and tech for an education nonprofit."],
 ["Current","Tech Lead & Volunteer Coordinator","Islamic Community Center of Des Plaines","Coordinate about 20 volunteers. Built a Google Sheets tracker for volunteers and assets during Ramadan and events, and run email and data with Mailchimp."],
 ["Past","AI Automation Developer","CEA Tracker","Built an AI workflow for market data backed by a SQL database."],
